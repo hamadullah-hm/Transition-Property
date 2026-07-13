@@ -1,0 +1,33 @@
+div{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    transition: all 3s;
+}
+
+div:hover{
+    background-color: blueviolet;
+    width: 300px;
+    transform: rotate(250deg);
+}
+
+.head{
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    width: 200px;
+    height: 50px;
+    padding: 10px;
+    transition: all 0.4s;
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+    
+
+}
